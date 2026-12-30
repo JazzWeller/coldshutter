@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The same values as Ink in ui/Style.kt. -->
+    <color name="deep">#0B2239</color>
+    <color name="paper">#EEF3F1</color>
+    <color name="emulsion">#DDE07A</color>
+
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/deep</item>
+        <item name="android:colorBackground">@color/deep</item>
+        <item name="android:colorAccent">@color/emulsion</item>
+        <item name="android:textColorPrimary">@color/paper</item>
+        <item name="android:windowSplashScreenBackground">@color/deep</item>
+    </style>
+</resources>

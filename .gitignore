@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+# Your signing key. Never commit these.
+signing.properties
+*.jks
+*.keystore
+__pycache__/
